@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-08",
+  "publication_order": [
+    "handbook/01-getting-started.md",
+    "handbook/02-operating.md",
+    "handbook/03-scripting.md",
+    "reference/scripting/language.md",
+    "reference/scripting/ui.md",
+    "reference/scripting/native-ui.md",
+    "reference/protocol/wire-v2.md",
+    "verification.md"
+  ],
+  "chapters": [
+    {
+      "path": "reference/scripting/language.md",
+      "status": "current-source-reviewed",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "d34114ab6a758a1376ef6277434af5f678a1e266",
+          "path": "rustyscript/README.md"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "d34114ab6a758a1376ef6277434af5f678a1e266",
+          "path": "rustyscript/runtime.h"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "d34114ab6a758a1376ef6277434af5f678a1e266",
+          "path": "rustyscript/runtime.c"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "d34114ab6a758a1376ef6277434af5f678a1e266",
+          "path": "rustyscript/GNUmakefile"
+        }
+      ]
+    },
+    {
+      "path": "reference/scripting/ui.md",
+      "status": "current-source-reviewed-experimental",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "d34114ab6a758a1376ef6277434af5f678a1e266",
+          "path": "rustyscript/UI-API.md"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "d34114ab6a758a1376ef6277434af5f678a1e266",
+          "path": "rustyscript/runtime.c"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "d34114ab6a758a1376ef6277434af5f678a1e266",
+          "path": "librustyui/core/layout.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "e951c7bc91324640ae162812262fcfe08efd9ebc",
+          "path": "rrclient/script.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "e951c7bc91324640ae162812262fcfe08efd9ebc",
+          "path": "rrclient/gtk/gtk.script-gui.c"
+        }
+      ]
+    },
+    {
+      "path": "reference/scripting/native-ui.md",
+      "status": "current-source-derived-index",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "e951c7bc91324640ae162812262fcfe08efd9ebc",
+          "path": "rrclient/script.c"
+        }
+      ]
+    },
+    {
+      "path": "handbook/01-getting-started.md",
+      "status": "current-source-reviewed",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rrpk",
+          "revision": "efa3b0ec929a157bf367341badbb30fbc3941435",
+          "path": "README.txt"
+        },
+        {
+          "repository": "PripyatAutomations/rrpk",
+          "revision": "efa3b0ec929a157bf367341badbb30fbc3941435",
+          "path": "reinstall.sh"
+        },
+        {
+          "repository": "PripyatAutomations/rrpk",
+          "revision": "efa3b0ec929a157bf367341badbb30fbc3941435",
+          "path": "install-deps.sh"
+        },
+        {
+          "repository": "PripyatAutomations/rrpk",
+          "revision": "efa3b0ec929a157bf367341badbb30fbc3941435",
+          "path": "packaging/README.md"
+        },
+        {
+          "repository": "PripyatAutomations/librrprotocol",
+          "revision": "2940957ebaea47922eb22edc197cad4c54e5cda7",
+          "path": "wire-version.h"
+        }
+      ]
+    },
+    {
+      "path": "handbook/02-operating.md",
+      "status": "current-source-reviewed",
+      "license": "GPL-2.0-only",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "e951c7bc91324640ae162812262fcfe08efd9ebc",
+          "path": "doc/operator-guide.md"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "e951c7bc91324640ae162812262fcfe08efd9ebc",
+          "path": "README.md"
+        }
+      ]
+    },
+    {
+      "path": "handbook/03-scripting.md",
+      "status": "current-source-reviewed-experimental",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "e951c7bc91324640ae162812262fcfe08efd9ebc",
+          "path": "doc/RUSTYSCRIPT-START-HERE.md"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "e951c7bc91324640ae162812262fcfe08efd9ebc",
+          "path": "rrclient/script.c"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "d34114ab6a758a1376ef6277434af5f678a1e266",
+          "path": "rustyscript/runtime.h"
+        }
+      ]
+    },
+    {
+      "path": "reference/protocol/wire-v2.md",
+      "status": "current-source-reviewed",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/librrprotocol",
+          "revision": "2940957ebaea47922eb22edc197cad4c54e5cda7",
+          "path": "wire-version.h"
+        },
+        {
+          "repository": "PripyatAutomations/librrprotocol",
+          "revision": "2940957ebaea47922eb22edc197cad4c54e5cda7",
+          "path": "wire.h"
+        },
+        {
+          "repository": "PripyatAutomations/librrprotocol",
+          "revision": "2940957ebaea47922eb22edc197cad4c54e5cda7",
+          "path": "wire-schema.json"
+        },
+        {
+          "repository": "PripyatAutomations/librrprotocol",
+          "revision": "2940957ebaea47922eb22edc197cad4c54e5cda7",
+          "path": "doc/wire-v2.md"
+        }
+      ]
+    }
+  ],
+  "verification": "verification.md",
+  "policy": "Only reviewed chapters; do not include retained upstream historical or unreviewed documents automatically."
+}

@@ -1,0 +1,23 @@
+# Verification and publication status
+
+Reviewed on December 8, 2026. "Current" means the documented statement was checked against an identified source revision or an applicable test result; it does **not** mean every feature passed live integration testing. See [sources.json](sources.json) for pinned source paths and revisions.
+
+| Scope | Evidence | Status |
+| --- | --- | --- |
+| RustyScript typed widget/runtime behavior | [runtime test run](https://github.com/PripyatAutomations/librustyaxe/actions) and [public header](https://github.com/PripyatAutomations/librustyaxe/blob/d34114ab6a758a1376ef6277434af5f678a1e266/rustyscript/runtime.h) | Source reviewed; standalone runtime tests passed in earlier CI |
+| All eight executable wizard pages | [RustyRig integration run 48120159264](https://github.com/PripyatAutomations/rustyrig-fw/actions/runs/48120159264) | Mocked page initialization passed, not a fresh-server live GTK test |
+| Shipped declarative layouts | Same integration run | **Fail:** `server-groups.rrs` invalid/duplicate widget ID in TUI and GTK model loading; no claim of complete frontend parity |
+| Shared RustyUI model | [library run 48119845895](https://github.com/PripyatAutomations/librustyaxe/actions/runs/48119845895) | Model test passed; overall run failed on separate patchbay block-count assertion |
+| Protocol v2 | Version header, schema, feature-mask declarations | Source reviewed; cross-version interoperability and browser parity not certified |
+| Installation | rrpk root entry points and master branch docs | Source reviewed; fresh install not performed in this migration |
+| Live radio/SDR/PCM graph, permissions, exact GUI paths | Prior source guides and open audit | Not certified for migration yet |
+
+Do not treat a parser test, mocked event test, accepted configuration save or directory listing as evidence of actual radio/PCM functionality. Experimental UI APIs are included only with explicit support limits.
+
+## Retained source documentation
+
+The [December 8 upstream audit](https://github.com/PripyatAutomations/rustyrig-fw/blob/e951c7bc91324640ae162812262fcfe08efd9ebc/doc/DOCUMENTATION-AUDIT-2026-12-08.md) is historical context. Unreviewed detailed UI/native API, hardware setup, SDR, routing, modem, browser and release instructions remain upstream and are excluded from the handbook until individually revalidated. The `old-v1docs` index in the firmware repository identifies historical documents; old documents must not be harvested automatically.
+
+## Publication rule
+
+Generate only the current chapter list in `sources.json`, not a recursive glob of upstream Markdown. Record the source revisions and distinguish source review from tested operation. Update the manifest when reviewing a source change. Check links and executable examples before publishing a release handbook.
