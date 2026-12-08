@@ -25,3 +25,7 @@ The [December 8 upstream audit](https://github.com/PripyatAutomations/rustyrig-f
 ## Publication rule
 
 Generate only the ordered `sections` and `publication_order` in `sources.json`; **Automating With RustyScript** is the final book section. Chapter filenames are stable paths, not authoritative chapter numbers. Generate the current chapter list, not a recursive glob of upstream Markdown. Record the source revisions and distinguish source review from tested operation. Update the manifest when reviewing a source change. Check links and executable examples before publishing a release handbook.
+
+## Naming and routing review
+
+The routing signal, utility catalogue, sequence and application API chapters were source-reviewed at firmware revision 7c152648b56e88841760b7aac089cefb3ca2b395. The alpha utility input-name alignment is committed but not yet integration-tested. The future type-driven port architecture is deliberately excluded from current handbook contracts; see the [main-repo rework backlog](https://github.com/PripyatAutomations/rustyrig-fw/blob/7c152648b56e88841760b7aac089cefb3ca2b395/doc/NAMING-AND-PORT-REWORK.md). Hardware-specific and plugin port inventories, graph inspection schemas and complete native return/error contracts remain incomplete.

@@ -7,6 +7,8 @@
     "handbook/04-gtk-workspace.md",
     "handbook/05-connections-and-receivers.md",
     "handbook/06-routing-and-admin.md",
+    "reference/routing/names-and-signals.md",
+    "reference/routing/blocks.md",
     "reference/protocol/wire-v2.md",
     "verification.md",
     "handbook/03-scripting.md",
@@ -16,6 +18,9 @@
     "reference/scripting/ui.md",
     "reference/scripting/widget-types.md",
     "reference/scripting/native-ui.md",
+    "reference/scripting/routing-api.md",
+    "reference/scripting/sequence-api.md",
+    "reference/scripting/application-api.md",
     "reference/scripting/native-functions.md"
   ],
   "chapters": [
@@ -386,6 +391,161 @@
           "path": "rrscript/host.c"
         }
       ]
+    },
+    {
+      "path": "reference/routing/names-and-signals.md",
+      "status": "current-source-reviewed-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "inc/rrclient/audio.graph.h"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrclient/audio.blocks.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrclient/logic.model.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrserver/gpio.blocks.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrclient/defconfig.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrserver/defconfig.c"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "cb80f366d346889493a1974cae9471d19006458f",
+          "path": "rustyscript/signal.gate.h"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "cb80f366d346889493a1974cae9471d19006458f",
+          "path": "rustyscript/patchbay.h"
+        },
+        {
+          "repository": "PripyatAutomations/librrprotocol",
+          "revision": "11d4621c6c953f0cac44838a880f06bec67b6cc0",
+          "path": "wire-schema.json"
+        }
+      ]
+    },
+    {
+      "path": "reference/routing/blocks.md",
+      "status": "current-source-reviewed-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrclient/audio.blocks.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "inc/rrclient/audio.blocks.h"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrclient/script.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrclient/logic.model.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrserver/gpio.blocks.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrclient/gtk/gtk.server-gpio.inc"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "cb80f366d346889493a1974cae9471d19006458f",
+          "path": "rustyscript/audio.logic.h"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "cb80f366d346889493a1974cae9471d19006458f",
+          "path": "rustyscript/signal.gate.h"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "cb80f366d346889493a1974cae9471d19006458f",
+          "path": "rustyscript/patchbay.h"
+        }
+      ]
+    },
+    {
+      "path": "reference/scripting/routing-api.md",
+      "status": "current-source-reviewed-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrclient/script.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrclient/audio.blocks.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrclient/logic.model.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrscripts/routing-utility-replay.rrs"
+        }
+      ]
+    },
+    {
+      "path": "reference/scripting/sequence-api.md",
+      "status": "current-source-reviewed-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrscript/sequence.bindings.c"
+        }
+      ]
+    },
+    {
+      "path": "reference/scripting/application-api.md",
+      "status": "current-source-reviewed-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "path": "rrclient/script.c"
+        }
+      ]
     }
   ],
   "verification": "verification.md",
@@ -398,7 +558,9 @@
         "handbook/02-operating.md",
         "handbook/04-gtk-workspace.md",
         "handbook/05-connections-and-receivers.md",
-        "handbook/06-routing-and-admin.md"
+        "handbook/06-routing-and-admin.md",
+        "reference/routing/names-and-signals.md",
+        "reference/routing/blocks.md"
       ]
     },
     {
@@ -418,6 +580,9 @@
         "reference/scripting/ui.md",
         "reference/scripting/widget-types.md",
         "reference/scripting/native-ui.md",
+        "reference/scripting/routing-api.md",
+        "reference/scripting/sequence-api.md",
+        "reference/scripting/application-api.md",
         "reference/scripting/native-functions.md"
       ]
     }

@@ -11,22 +11,27 @@ Current, source-reviewed documentation for RustyRig Remote server and client. Th
 3. [GTK workspace, toolbar and Panels menu](handbook/04-gtk-workspace.md)
 4. [Connections, receivers, map and channel memories](handbook/05-connections-and-receivers.md)
 5. [Routing, server configuration and administration](handbook/06-routing-and-admin.md)
+6. [Routing names, identities and signal types](reference/routing/names-and-signals.md)
+7. [Routing blocks and pins](reference/routing/blocks.md)
 
 ### Protocol and verification
 
-6. [Wire protocol v2 and compatibility](reference/protocol/wire-v2.md)
-7. [Verification and publication status](verification.md)
+8. [Wire protocol v2 and compatibility](reference/protocol/wire-v2.md)
+9. [Verification and publication status](verification.md)
 
 ### Automating With RustyScript
 
-8. [Start scripting](handbook/03-scripting.md)
-9. [Scripts Manager, editor and console](handbook/07-scripting-tools.md)
-10. [RustyScript language and VM](reference/scripting/language.md)
-11. [Common host APIs: state, timers, strings and I/O](reference/scripting/host-api.md)
-12. [Widget handles and packing](reference/scripting/ui.md)
-13. [Widget types, dialogs and events](reference/scripting/widget-types.md)
-14. [Client UI native API inventory](reference/scripting/native-ui.md)
-15. [Full native registration index](reference/scripting/native-functions.md)
+10. [Start scripting](handbook/03-scripting.md)
+11. [Scripts Manager, editor and console](handbook/07-scripting-tools.md)
+12. [RustyScript language and VM](reference/scripting/language.md)
+13. [Common host APIs: state, timers, strings and I/O](reference/scripting/host-api.md)
+14. [Widget handles and packing](reference/scripting/ui.md)
+15. [Widget types, dialogs and events](reference/scripting/widget-types.md)
+16. [Client UI native API inventory](reference/scripting/native-ui.md)
+17. [Routing scripting APIs](reference/scripting/routing-api.md)
+18. [Script-local sequencing](reference/scripting/sequence-api.md)
+19. [Application-native API contracts](reference/scripting/application-api.md)
+20. [Full native registration index](reference/scripting/native-functions.md)
 
 ## Maintaining this documentation
 
