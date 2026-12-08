@@ -5,6 +5,10 @@
     "handbook/01-getting-started.md",
     "handbook/02-operating.md",
     "handbook/03-scripting.md",
+    "handbook/04-gtk-workspace.md",
+    "handbook/05-connections-and-receivers.md",
+    "handbook/06-routing-and-admin.md",
+    "handbook/07-scripting-tools.md",
     "reference/scripting/language.md",
     "reference/scripting/ui.md",
     "reference/scripting/native-ui.md",
@@ -178,6 +182,134 @@
           "repository": "PripyatAutomations/librrprotocol",
           "revision": "2940957ebaea47922eb22edc197cad4c54e5cda7",
           "path": "doc/wire-v2.md"
+        }
+      ]
+    },
+    {
+      "path": "handbook/04-gtk-workspace.md",
+      "status": "current-source-reviewed-gtk-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.window.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.tabs.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.tabs.menu.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.hotkey.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.help.c"
+        }
+      ]
+    },
+    {
+      "path": "handbook/05-connections-and-receivers.md",
+      "status": "current-source-reviewed-gtk-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.serverpick.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.serveredit.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.receiver-directory.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.map.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.channel-presets.c"
+        }
+      ]
+    },
+    {
+      "path": "handbook/06-routing-and-admin.md",
+      "status": "current-source-reviewed-gtk-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.audio-routing.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.server-routing.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.decoders.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.admin.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.admin.access.c"
+        }
+      ]
+    },
+    {
+      "path": "handbook/07-scripting-tools.md",
+      "status": "current-source-reviewed-gtk-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.scripts.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.file-editor.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.logview.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrscript/host.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/script.c"
         }
       ]
     }

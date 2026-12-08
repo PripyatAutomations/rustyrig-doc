@@ -7,6 +7,10 @@ Current, source-reviewed documentation for RustyRig Remote server and client. Th
 1. [Getting started and installation](handbook/01-getting-started.md)
 2. [Operating and listening](handbook/02-operating.md)
 3. [Start scripting](handbook/03-scripting.md)
+4. [GTK workspace, toolbar and Panels menu](handbook/04-gtk-workspace.md)
+5. [Connections, receivers, map and channel memories](handbook/05-connections-and-receivers.md)
+6. [Routing, server configuration and administration](handbook/06-routing-and-admin.md)
+7. [Scripts Manager, editor, console and settings](handbook/07-scripting-tools.md)
 
 ## Reference
 
