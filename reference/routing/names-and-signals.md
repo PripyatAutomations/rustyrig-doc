@@ -32,9 +32,9 @@ The generic patchbay stores separate node and port identifiers, each in a 64-byt
 | STRING | Text |
 | IQ | Complex samples |
 
-The shared rr_signal_type_t enumerates these types. EVENT exists in the separate sequencing model, not in that enum. PTT and COS are semantic roles of BOOL; the current shared compatibility helper still checks non-generic roles as well as type. This restriction is not a universal authorization mechanism. PTT safety and authority must be enforced by the physical TX sink.
+The shared rr_signal_type_t enumerates these types. EVENT exists in the separate sequencing model, not in that enum. PTT and COS are semantic roles of BOOL. The generic signal compatibility helper and shared patchbay graph now compare payload types without requiring matching semantic roles. Existing hardware-facing/GTK restrictions remain pending migration and sink authorization audit. This is not a universal authorization mechanism. PTT safety and authority must be enforced by the physical TX sink.
 
-Connection direction is output to input; ANY must resolve to a concrete type. A valid value has a type, validity flag and borrowed data. No implicit reinterpretation of PCM, IQ or control payloads. In the PCM graph channel masks are 1=left, 2=right, 3=both, not channel counts. The generic graph also stores direction, units and optional numeric ranges. The shared C port definition uses an ID string separate from the signal descriptor.
+Connection direction is output to input; ANY must resolve to a concrete type. A valid value has a type, validity flag and borrowed data. No implicit reinterpretation of PCM, IQ or control payloads. In the PCM graph channel masks are 1=left, 2=right, 3=both, not channel counts. The generic graph also stores direction, units and optional numeric ranges. The shared graph now supports explicit numeric module-local socket IDs with independent labels through rrs_patch_socket_add/find/connect/disconnect/set_label. Legacy string-key endpoints remain in the adapter; not all live graph engines use numeric endpoints.
 
 ## Naming across subsystems
 

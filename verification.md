@@ -29,3 +29,7 @@ Generate only the ordered `sections` and `publication_order` in `sources.json`; 
 ## Naming and routing review
 
 The routing signal, utility catalogue, sequence and application API chapters were source-reviewed at firmware revision 7c152648b56e88841760b7aac089cefb3ca2b395. The alpha utility input-name alignment is committed but not yet integration-tested. The future type-driven port architecture is deliberately excluded from current handbook contracts; see the [main-repo rework backlog](https://github.com/PripyatAutomations/rustyrig-fw/blob/7c152648b56e88841760b7aac089cefb3ca2b395/doc/NAMING-AND-PORT-REWORK.md). Hardware-specific and plugin port inventories, graph inspection schemas and complete native return/error contracts remain incomplete.
+
+## Typed socket migration
+
+The shared graph numeric socket tests passed in the RustyScript workflow at 58926647. RustyRig integration passed at 6f4f08c4 after fixing the duplicate Server Groups dialog ID. Numbered script-block declarations and the generic signal compatibility update are newer commits; their live adapters and hardware paths are not certified. Current utility wiring exposes numeric destination IDs, not a fully unified graph-wide source endpoint. No global 0–10 V conversion has been applied. See the firmware architecture backlog for pending work.

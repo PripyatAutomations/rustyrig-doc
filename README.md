@@ -29,9 +29,10 @@ Current, source-reviewed documentation for RustyRig Remote server and client. Th
 15. [Widget types, dialogs and events](reference/scripting/widget-types.md)
 16. [Client UI native API inventory](reference/scripting/native-ui.md)
 17. [Routing scripting APIs](reference/scripting/routing-api.md)
-18. [Script-local sequencing](reference/scripting/sequence-api.md)
-19. [Application-native API contracts](reference/scripting/application-api.md)
-20. [Full native registration index](reference/scripting/native-functions.md)
+18. [Script-defined blocks and typed sockets](reference/scripting/script-blocks.md)
+19. [Script-local sequencing](reference/scripting/sequence-api.md)
+20. [Application-native API contracts](reference/scripting/application-api.md)
+21. [Full native registration index](reference/scripting/native-functions.md)
 
 ## Maintaining this documentation
 

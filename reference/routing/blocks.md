@@ -25,7 +25,7 @@ Utility IDs are proc.utility.N (slots 1–16). The case-sensitive factory token 
 | No factory token | AF view | Audio waterfall/view | IN_L | None |
 | No factory token | VFO/RF views | Receiver-associated display | None | None |
 
-Mixer/listener/selector input multiplicity comes from RR_AUDIO_MIX_INPUT_MAX; other utility inputs advertise one cable. Query routing.utility.ports(id) for current metadata. A rate argument is a configuration, not a verified measured sample clock.
+Mixer/listener/selector input multiplicity comes from RR_AUDIO_MIX_INPUT_MAX; other utility inputs advertise one cable. Query routing.utility.ports(id) for current metadata, including a numeric id and a display label. Numeric IDs are 1/2 for PCM inputs, 4/8 for PCM outputs, 16 for control, 32 for the Boolean output, 64 for threshold, and 128 for the numeric output. Only present ports appear in the descriptor list. Display names in the table are not wiring keys. Use routing.utility.properties(id) for the core property catalog. A rate argument is a configuration, not a verified measured sample clock.
 
 ## Property keys
 

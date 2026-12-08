@@ -9,18 +9,21 @@ These are current native contracts, not proposed API names. A true return from a
 | routing.utility.create | (kind,slot,rate_hz) | proc.utility.N string; queues creation |
 | routing.utility.list | () | Array of active IDs |
 | routing.utility.state | (id) | Dictionary or null |
-| routing.utility.ports | (id) | Array of descriptors |
+| routing.utility.ports | (id) | Array of descriptors, including numeric id and display label |
+| routing.utility.properties | (id) | Array of typed property descriptors |
 | routing.utility.inputs | (id) | Array of id, channels, checked dictionaries |
 | routing.utility.set | (id,property,value) | true on submission |
-| routing.utility.wire | (id,pin,source,connected) | true on submission |
+| routing.utility.wire | (id,port_id,source,connected) | true on submission |
 | routing.utility.remove | (id) | true on submission |
 | routing.utility.open | (id) | true on submission |
 | routing.utility.listener | () | Existing or requested stereo listener ID |
 | routing.utility.export | () | Replayable script string |
 
-Slots 1–16; rates 0,16000,44100,48000; zero selects automatic HQ rate for a resampler. Existing matching slots may be reused; incompatible occupation raises. The state dictionary includes id, kind (character), route, route_b, rate_hz, rate_auto, muted_pcm, threshold, value, notch settings/telemetry, control, source_a, source_b, selected_source, manual_source, auto, mixer_running, cos, score. Port dictionaries contain name, type (pcm/boolean/number), direction (in/out), multiplicity, unit, has_range, min, max, valid, current and rate_hz.
+Slots 1–16; rates 0,16000,44100,48000; zero selects automatic HQ rate for a resampler. Existing matching slots may be reused; incompatible occupation raises. The state dictionary includes id, kind (character), route, route_b, rate_hz, rate_auto, muted_pcm, threshold, value, notch settings/telemetry, control, source_a, source_b, selected_source, manual_source, auto, mixer_running, cos, score. Port dictionaries contain id (numeric), label (display text), name (legacy display label), type (pcm/boolean/number), direction (in/out), multiplicity, unit, has_range, min, max, valid, current and rate_hz.
 
-**Alpha naming change:** wiring now uses IN_L, IN_R, CONTROL, THRESHOLD and REDUCTION_DB, matching the descriptor input names. Old IN and IN_B replay scripts must be updated. This is the current input-only legacy API; general type-based sockets independent of labels are a separate planned rework. Empty source is invalid when connecting; mixer disconnects use the exact source identity. Port discovery is an observation, not a guarantee that a queued creation has completed.
+**Alpha socket migration:** the destination is now a numeric module-local port ID (1 = first PCM input, 2 = second PCM input, 16 = numeric control, 64 = threshold). Discover IDs using ports(id); labels are not accepted as wiring keys. IDs 4 and 8 identify PCM outputs, 32 a Boolean output, and 128 a numeric output. The source argument is still the legacy graph source string, not a universal numeric output endpoint. Core validates the requested input against the actual block after queued creation. A true result means request submitted, not execution acknowledged.
+
+Property discovery uses the same descriptor catalog as the core inspector: id, label, unit, value, min, max, step, writable and type. A property descriptor does not imply a new setter beyond the current routing.utility.set implementation.
 
 ```rustyscript
 script("/utility-list", "Inspect audio utilities", {

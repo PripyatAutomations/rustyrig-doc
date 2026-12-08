@@ -19,6 +19,7 @@
     "reference/scripting/widget-types.md",
     "reference/scripting/native-ui.md",
     "reference/scripting/routing-api.md",
+    "reference/scripting/script-blocks.md",
     "reference/scripting/sequence-api.md",
     "reference/scripting/application-api.md",
     "reference/scripting/native-functions.md"
@@ -399,42 +400,42 @@
       "sources": [
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "inc/rrclient/audio.graph.h"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrclient/audio.blocks.c"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrclient/logic.model.c"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrserver/gpio.blocks.c"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrclient/defconfig.c"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrserver/defconfig.c"
         },
         {
           "repository": "PripyatAutomations/librustyaxe",
-          "revision": "cb80f366d346889493a1974cae9471d19006458f",
+          "revision": "534fa4b6030b8a410910ce111b97de7edd976a54",
           "path": "rustyscript/signal.gate.h"
         },
         {
           "repository": "PripyatAutomations/librustyaxe",
-          "revision": "cb80f366d346889493a1974cae9471d19006458f",
+          "revision": "534fa4b6030b8a410910ce111b97de7edd976a54",
           "path": "rustyscript/patchbay.h"
         },
         {
@@ -451,47 +452,47 @@
       "sources": [
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrclient/audio.blocks.c"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "inc/rrclient/audio.blocks.h"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrclient/script.c"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrclient/logic.model.c"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrserver/gpio.blocks.c"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrclient/gtk/gtk.server-gpio.inc"
         },
         {
           "repository": "PripyatAutomations/librustyaxe",
-          "revision": "cb80f366d346889493a1974cae9471d19006458f",
+          "revision": "534fa4b6030b8a410910ce111b97de7edd976a54",
           "path": "rustyscript/audio.logic.h"
         },
         {
           "repository": "PripyatAutomations/librustyaxe",
-          "revision": "cb80f366d346889493a1974cae9471d19006458f",
+          "revision": "534fa4b6030b8a410910ce111b97de7edd976a54",
           "path": "rustyscript/signal.gate.h"
         },
         {
           "repository": "PripyatAutomations/librustyaxe",
-          "revision": "cb80f366d346889493a1974cae9471d19006458f",
+          "revision": "534fa4b6030b8a410910ce111b97de7edd976a54",
           "path": "rustyscript/patchbay.h"
         }
       ]
@@ -503,22 +504,22 @@
       "sources": [
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrclient/script.c"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrclient/audio.blocks.c"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrclient/logic.model.c"
         },
         {
           "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
+          "revision": "c793bae9da3b58a297bc4ffa6718c37222cb7993",
           "path": "rrscripts/routing-utility-replay.rrs"
         }
       ]
@@ -544,6 +545,33 @@
           "repository": "PripyatAutomations/rustyrig-fw",
           "revision": "7c152648b56e88841760b7aac089cefb3ca2b395",
           "path": "rrclient/script.c"
+        }
+      ]
+    },
+    {
+      "path": "reference/scripting/script-blocks.md",
+      "status": "current-source-reviewed-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "534fa4b6030b8a410910ce111b97de7edd976a54",
+          "path": "rustyscript/script.block.c"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "534fa4b6030b8a410910ce111b97de7edd976a54",
+          "path": "rustyscript/script.block.patch.c"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "534fa4b6030b8a410910ce111b97de7edd976a54",
+          "path": "rustyscript/patchbay.h"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "534fa4b6030b8a410910ce111b97de7edd976a54",
+          "path": "rustyscript/tests/test_script_block.c"
         }
       ]
     }
@@ -581,6 +609,7 @@
         "reference/scripting/widget-types.md",
         "reference/scripting/native-ui.md",
         "reference/scripting/routing-api.md",
+        "reference/scripting/script-blocks.md",
         "reference/scripting/sequence-api.md",
         "reference/scripting/application-api.md",
         "reference/scripting/native-functions.md"
