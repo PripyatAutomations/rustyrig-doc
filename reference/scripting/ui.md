@@ -222,3 +222,7 @@ This page intentionally separates **language features**, **host-provided
 APIs**, **backend support**, and **proposals**. For a generated user
 handbook, link to the canonical chapter rather than copying APIs into
 multiple divergent documents.
+
+## Related chapters
+
+See [widget kinds, dialogs and events](widget-types.md), [common host APIs](host-api.md) and the [full native registration index](native-functions.md).

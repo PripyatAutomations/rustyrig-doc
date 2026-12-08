@@ -4,20 +4,29 @@ Current, source-reviewed documentation for RustyRig Remote server and client. Th
 
 ## User Handbook
 
+### Getting started and operating
+
 1. [Getting started and installation](handbook/01-getting-started.md)
 2. [Operating and listening](handbook/02-operating.md)
-3. [Start scripting](handbook/03-scripting.md)
-4. [GTK workspace, toolbar and Panels menu](handbook/04-gtk-workspace.md)
-5. [Connections, receivers, map and channel memories](handbook/05-connections-and-receivers.md)
-6. [Routing, server configuration and administration](handbook/06-routing-and-admin.md)
-7. [Scripts Manager, editor, console and settings](handbook/07-scripting-tools.md)
+3. [GTK workspace, toolbar and Panels menu](handbook/04-gtk-workspace.md)
+4. [Connections, receivers, map and channel memories](handbook/05-connections-and-receivers.md)
+5. [Routing, server configuration and administration](handbook/06-routing-and-admin.md)
 
-## Reference
+### Protocol and verification
 
-- [RustyScript language and VM](reference/scripting/language.md)
-- [Widget handles and packing](reference/scripting/ui.md)
-- [Client UI native API inventory](reference/scripting/native-ui.md)
-- [Wire protocol v2 and compatibility](reference/protocol/wire-v2.md)
+6. [Wire protocol v2 and compatibility](reference/protocol/wire-v2.md)
+7. [Verification and publication status](verification.md)
+
+### Automating With RustyScript
+
+8. [Start scripting](handbook/03-scripting.md)
+9. [Scripts Manager, editor and console](handbook/07-scripting-tools.md)
+10. [RustyScript language and VM](reference/scripting/language.md)
+11. [Common host APIs: state, timers, strings and I/O](reference/scripting/host-api.md)
+12. [Widget handles and packing](reference/scripting/ui.md)
+13. [Widget types, dialogs and events](reference/scripting/widget-types.md)
+14. [Client UI native API inventory](reference/scripting/native-ui.md)
+15. [Full native registration index](reference/scripting/native-functions.md)
 
 ## Maintaining this documentation
 

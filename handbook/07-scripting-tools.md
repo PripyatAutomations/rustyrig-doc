@@ -29,17 +29,7 @@ Edit opens the File Editor. For script editing the source creates **Validate**, 
 
 Open Panels → Scripting → Script Console or use Debugger in the manager. The console contains diagnostic rows, Copy, Open Script, Clear and Evaluate. A diagnostics row can identify a script and source location. Evaluate runs a snippet in the console VM's scope, which is not automatically the scope of a selected handler. Handler-local values are not global variables; use documented state/debug APIs. The startup-error dialog offers a Scripts Manager shortcut. Avoid pasting untrusted scripts into Evaluate.
 
-## Config
-
-The Config toolbar tool contains Settings, Theme, Audio Devices, Watched Calls and Window State sections. Settings has Filter: with ordinary key/description text search, =key matching and ^prefix matching, and Save Config. Theme has Save Theme… and per-setting Reset (Auto for map settings). Audio Devices has Refresh devices and Apply selections; client devices are not remote server devices.
-
-Watched Calls contains Add…, Edit…, Remove, Global CQ only, and per-rule CQ only and Already worked controls. The form's “Mark worked when a matching QSO is logged (future)” is explicitly future functionality, not a completed logging integration.
-
-Window State supports Open only, Refresh, Mark, Save Changes, Discard Changes and Delete. It edits saved window geometry and state, not station hardware configuration. The Debug toolbar popover enumerates debug/profiling settings and has Save Config.
-
-## Logs and diagnostics
-
-The GTK Log page combines Client and Host streams. Export ▾ includes Diagnostic Bundle (ZIP)…. Logger Settings provides log-level rule controls (Add rule, Load, Save as…), file Browse…, Start capture, Stop and Apply / Reopen. Log table context actions include Select All and Find Related…. Export a relevant diagnostic bundle and remove secrets before sharing it. The exact cause of a routing or setup problem usually requires both client and server logs.
+For general client configuration and the Log page, see [GTK workspace](04-gtk-workspace.md).
 
 ## Implementation references
 

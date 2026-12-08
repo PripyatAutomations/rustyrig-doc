@@ -4,16 +4,19 @@
   "publication_order": [
     "handbook/01-getting-started.md",
     "handbook/02-operating.md",
-    "handbook/03-scripting.md",
     "handbook/04-gtk-workspace.md",
     "handbook/05-connections-and-receivers.md",
     "handbook/06-routing-and-admin.md",
+    "reference/protocol/wire-v2.md",
+    "verification.md",
+    "handbook/03-scripting.md",
     "handbook/07-scripting-tools.md",
     "reference/scripting/language.md",
+    "reference/scripting/host-api.md",
     "reference/scripting/ui.md",
+    "reference/scripting/widget-types.md",
     "reference/scripting/native-ui.md",
-    "reference/protocol/wire-v2.md",
-    "verification.md"
+    "reference/scripting/native-functions.md"
   ],
   "chapters": [
     {
@@ -214,6 +217,16 @@
           "repository": "PripyatAutomations/rustyrig-fw",
           "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
           "path": "rrclient/gtk/gtk.help.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.file-editor.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.logview.c"
         }
       ]
     },
@@ -312,8 +325,101 @@
           "path": "rrclient/script.c"
         }
       ]
+    },
+    {
+      "path": "reference/scripting/native-functions.md",
+      "status": "current-source-derived-index",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/script.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrscript/host.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrscript/sequence.bindings.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrserver/script.graph.inc"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrserver/script.gpio.inc"
+        }
+      ]
+    },
+    {
+      "path": "reference/scripting/widget-types.md",
+      "status": "current-source-reviewed-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/gtk/gtk.script-gui.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrclient/script.c"
+        }
+      ]
+    },
+    {
+      "path": "reference/scripting/host-api.md",
+      "status": "current-source-reviewed-not-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/rustyrig-fw",
+          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "path": "rrscript/host.c"
+        }
+      ]
     }
   ],
   "verification": "verification.md",
-  "policy": "Only reviewed chapters; do not include retained upstream historical or unreviewed documents automatically."
+  "policy": "Only reviewed chapters; do not include retained upstream historical or unreviewed documents automatically.",
+  "sections": [
+    {
+      "title": "Getting started and operating",
+      "chapters": [
+        "handbook/01-getting-started.md",
+        "handbook/02-operating.md",
+        "handbook/04-gtk-workspace.md",
+        "handbook/05-connections-and-receivers.md",
+        "handbook/06-routing-and-admin.md"
+      ]
+    },
+    {
+      "title": "Protocol and verification",
+      "chapters": [
+        "reference/protocol/wire-v2.md",
+        "verification.md"
+      ]
+    },
+    {
+      "title": "Automating With RustyScript",
+      "chapters": [
+        "handbook/03-scripting.md",
+        "handbook/07-scripting-tools.md",
+        "reference/scripting/language.md",
+        "reference/scripting/host-api.md",
+        "reference/scripting/ui.md",
+        "reference/scripting/widget-types.md",
+        "reference/scripting/native-ui.md",
+        "reference/scripting/native-functions.md"
+      ]
+    }
+  ]
 }

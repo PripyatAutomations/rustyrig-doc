@@ -14,10 +14,14 @@ Reviewed on December 8, 2026. "Current" means the documented statement was check
 
 Do not treat a parser test, mocked event test, accepted configuration save or directory listing as evidence of actual radio/PCM functionality. Experimental UI APIs are included only with explicit support limits.
 
+## December 8 GTK and scripting documentation review
+
+The new workspace, receiver, routing/admin and scripting-tool chapters were reviewed against menu construction, callbacks and dialog labels in firmware revision `ad6d30b089143769bdd8073f39eb6877b11dcb46`. The native-function index derives from the registration tables in that revision. Widget types and event fields were reviewed against the GTK script renderer. These are source-reviewed references, not live session verification. Native signatures and return/error contracts are still incomplete for functions not covered in the prose API chapters.
+
 ## Retained source documentation
 
 The [December 8 upstream audit](https://github.com/PripyatAutomations/rustyrig-fw/blob/e951c7bc91324640ae162812262fcfe08efd9ebc/doc/DOCUMENTATION-AUDIT-2026-12-08.md) is historical context. Unreviewed detailed UI/native API, hardware setup, SDR, routing, modem, browser and release instructions remain upstream and are excluded from the handbook until individually revalidated. The `old-v1docs` index in the firmware repository identifies historical documents; old documents must not be harvested automatically.
 
 ## Publication rule
 
-Generate only the current chapter list in `sources.json`, not a recursive glob of upstream Markdown. Record the source revisions and distinguish source review from tested operation. Update the manifest when reviewing a source change. Check links and executable examples before publishing a release handbook.
+Generate only the ordered `sections` and `publication_order` in `sources.json`; **Automating With RustyScript** is the final book section. Chapter filenames are stable paths, not authoritative chapter numbers. Generate the current chapter list, not a recursive glob of upstream Markdown. Record the source revisions and distinguish source review from tested operation. Update the manifest when reviewing a source change. Check links and executable examples before publishing a release handbook.
