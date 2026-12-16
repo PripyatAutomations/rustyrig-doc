@@ -1,5 +1,7 @@
 # RustyScript native function index
 
+**December 2026 addendum:** This is a historical snapshot from the pre-split source tree, not a complete current index. Recently added `routing.block.properties`, `routing.block.get`, `routing.block.set`, `routing.block.configure` and `routing.server.audio.apply` are documented in the [current block property reference](block-properties.md). Source registration counts below refer only to the earlier snapshot; do not treat them as a current capability count.
+
 Source-derived index at [rustyrig-fw ad6d30b0](https://github.com/PripyatAutomations/rustyrig-fw/commit/ad6d30b089143769bdd8073f39eb6877b11dcb46). **246 distinct registrations across the reviewed source files** (counted once per file). Scope describes registration context, not authorization or a promise of frontend compatibility. This index covers explicit literal registrations and local REG macros in the five files cited below; interpreter built-ins and dynamically registered extensions are separate. Each native links directly to its registration. See [widget types and events](widget-types.md), [common host APIs](host-api.md) and [UI API](ui.md).
 
 ## Shared host (53)

@@ -40,6 +40,7 @@ This illustrates source-reviewed API signatures; it has not been executed agains
 
 - [Language syntax and runtime](../reference/scripting/language.md)
 - [Widget factories, packing and lifecycle](../reference/scripting/ui.md)
+- [Generic block properties and extension providers](../reference/scripting/block-properties.md)
 - [Native UI function inventory](../reference/scripting/native-ui.md)
 
 Bundled scripts are available in [rrscripts](https://github.com/PripyatAutomations/rustyrig-fw/tree/e951c7bc91324640ae162812262fcfe08efd9ebc/rrscripts). Consult [verification notes](../verification.md) before treating experimental scripts as production-ready.

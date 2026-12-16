@@ -2,6 +2,18 @@
 
 These are current native contracts, not proposed API names. A true return from a queued operation indicates submission, not successful execution. [Block catalogue](../routing/blocks.md) documents utility class tokens and pin types.
 
+## Generic block properties (all provider-backed families)
+
+The reusable `routing.block.properties/get/set/configure` interface is the primary introspection and configuration contract for built-in and future add-on blocks. No fixed number of properties or per-block scripting namespace is required. Local state and server-owned graph state have different activation/permission semantics. See the full [Block property provider reference](block-properties.md), especially the transaction and server ownership sections.
+
+| Function | Arguments | Result |
+| --- | --- | --- |
+| `routing.block.properties` | `(id)` | Array of typed descriptor dictionaries or null |
+| `routing.block.get` | `(id,name)` | Typed observed value or null |
+| `routing.block.set` | `(id,name,value)` | Boolean request acceptance |
+| `routing.block.configure` | `(id,dict)` | Boolean atomic configuration request acceptance |
+| `routing.server.audio.apply` | `()` | Boolean staged SrvRouting submission via revisioned APPLY |
+
 ## Utility API
 
 | Function | Arguments | Return |

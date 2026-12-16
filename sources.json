@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "review_date": "2026-12-08",
+  "review_date": "2026-12-16",
   "publication_order": [
     "handbook/01-getting-started.md",
     "handbook/02-operating.md",
@@ -19,6 +19,7 @@
     "reference/scripting/widget-types.md",
     "reference/scripting/native-ui.md",
     "reference/scripting/routing-api.md",
+    "reference/scripting/block-properties.md",
     "reference/scripting/script-blocks.md",
     "reference/scripting/sequence-api.md",
     "reference/scripting/application-api.md",
@@ -572,6 +573,38 @@
           "repository": "PripyatAutomations/librustyaxe",
           "revision": "534fa4b6030b8a410910ce111b97de7edd976a54",
           "path": "rustyscript/tests/test_script_block.c"
+        }
+      ]
+    },
+    {
+      "path": "reference/scripting/block-properties.md",
+      "status": "current-source-reviewed-not-build-or-live-tested",
+      "license": "MIT",
+      "sources": [
+        {
+          "repository": "PripyatAutomations/librustyrig",
+          "revision": "836a3180dc33fec0cb6acfd392c3d6f01bdee204",
+          "path": "include/librustyrig/block.registry.h"
+        },
+        {
+          "repository": "PripyatAutomations/librustyrig",
+          "revision": "836a3180dc33fec0cb6acfd392c3d6f01bdee204",
+          "path": "src/block.properties.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-client",
+          "revision": "a7fbb4527c38a14390d6b4d1c3d0cb405aeaca26",
+          "path": "rrclient/script.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-client",
+          "revision": "a7fbb4527c38a14390d6b4d1c3d0cb405aeaca26",
+          "path": "rrclient/gtk/gtk.server-routing.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-rrserver",
+          "revision": "be562f45701fc7e8f77c331e47842ca5424602d8",
+          "path": "rrserver/events.admin.c"
         }
       ]
     }
