@@ -53,11 +53,9 @@ A descriptor may be readable but not writable; hardware may be offline, an obser
 ## Configuration and lifecycle
 
 ```rustyscript
-bool accepted = routing.block.configure("tone.detector_1", dict {
-    frequency_hz=3100;
-    tolerance_hz=50;
-    threshold_dbfs=-42;
-    purity=0.8;
+// A provider-owned modem instance; no modem-specific scripting API is needed.
+bool accepted = routing.block.configure("modem1", dict {
+    type="olivia";
 })
 ```
 
@@ -78,7 +76,8 @@ For the local modem provider, decoder type, mode, parameter, running, TX-enabled
 In SrvRouting, a script or dialog edits the **staged document**. For example:
 
 ```rustyscript
-routing.block.set("tone.detector_1", "frequency_hz", 3100)
+// Example requires a staged routing document containing trunk.0.
+routing.block.set("trunk.0", "label", "RX monitor")
 routing.server.audio.apply()
 ```
 
