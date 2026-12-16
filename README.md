@@ -29,13 +29,14 @@ Current, source-reviewed documentation for RustyRig Remote server and client. Th
 15. [Widget types, dialogs and events](reference/scripting/widget-types.md)
 16. [Client UI native API inventory](reference/scripting/native-ui.md)
 17. [Routing scripting APIs](reference/scripting/routing-api.md)
-18. [Script-defined blocks and typed sockets](reference/scripting/script-blocks.md)
-19. [Script-local sequencing](reference/scripting/sequence-api.md)
-20. [Application-native API contracts](reference/scripting/application-api.md)
-21. [Full native registration index](reference/scripting/native-functions.md)
+18. [Generic block properties and add-on provider contract](reference/scripting/block-properties.md)
+19. [Script-defined blocks and typed sockets](reference/scripting/script-blocks.md)
+20. [Script-local sequencing](reference/scripting/sequence-api.md)
+21. [Application-native API contracts](reference/scripting/application-api.md)
+22. [Full native registration index](reference/scripting/native-functions.md)
 
 ## Maintaining this documentation
 
 [sources.json](sources.json) is the explicit input list for the future generated handbook. Every migrated chapter identifies reviewed source revisions. [Verification and limitations](verification.md) records what has actually been tested. Old and unreviewed documents remain in the original repositories, not in the handbook inputs. [Licenses and attribution](LICENSES.md).
 
-The upstream [RustyRig source](https://github.com/PripyatAutomations/rustyrig-fw) and [packaging toolkit](https://github.com/PripyatAutomations/rrpk) remain the authoritative source and build repositories.
+Active implementation lives in [librustyrig](https://github.com/PripyatAutomations/librustyrig), [rustyrig-client](https://github.com/PripyatAutomations/rustyrig-client), and [rustyrig-rrserver](https://github.com/PripyatAutomations/rustyrig-rrserver). [rustyrig-fw](https://github.com/PripyatAutomations/rustyrig-fw) preserves the historical combined tree; [rrpk](https://github.com/PripyatAutomations/rrpk) supplies packaging and build tools.
