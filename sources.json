@@ -578,7 +578,7 @@
     },
     {
       "path": "reference/scripting/block-properties.md",
-      "status": "current-source-reviewed-not-build-or-live-tested",
+      "status": "current-source-reviewed-registry-not-build-or-live-tested",
       "license": "MIT",
       "sources": [
         {
@@ -605,6 +605,26 @@
           "repository": "PripyatAutomations/rustyrig-rrserver",
           "revision": "be562f45701fc7e8f77c331e47842ca5424602d8",
           "path": "rrserver/events.admin.c"
+        },
+        {
+          "repository": "PripyatAutomations/librustyrig",
+          "revision": "9bf9f9862c72dacf0935302c22e5e50637984961",
+          "path": "src/block.properties.c"
+        },
+        {
+          "repository": "PripyatAutomations/librustyaxe",
+          "revision": "501217e1db4d90bc7e94b5409c2430c6367ce30c",
+          "path": "rustyscript/runtime.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-client",
+          "revision": "0165d03208efaff08c004dcaa3b7a5da35f056c3",
+          "path": "rrclient/audio.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-client",
+          "revision": "c3b264a2ffed4e467d067045bb9770864264ce97",
+          "path": "rrclient/gtk/gtk.server-routing.c"
         }
       ]
     }

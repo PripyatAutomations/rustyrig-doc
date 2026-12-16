@@ -14,6 +14,10 @@ Reviewed on December 8, 2026. "Current" means the documented statement was check
 
 Do not treat a parser test, mocked event test, accepted configuration save or directory listing as evidence of actual radio/PCM functionality. Experimental UI APIs are included only with explicit support limits.
 
+## December 16 provider-registry migration (not yet built here)
+
+Source changes add a shared dynamic provider registry in `librustyrig`, self-registration for client built-ins, GTK module registration/unregistration, a generic Properties editor and arbitrary-key RustyScript dictionary enumeration in `librustyaxe`. Unit tests were added for resolver registration/unregistration and dictionary iteration. **These tests were committed but not executed as part of this documentation update.** In particular, no live end-to-end plugin loading/unloading or multi-repository compilation has been certified here. The [provider reference](reference/scripting/block-properties.md) separates implemented interfaces from future add-on requirements.
+
 ## December 8 GTK and scripting documentation review
 
 The new workspace, receiver, routing/admin and scripting-tool chapters were reviewed against menu construction, callbacks and dialog labels in firmware revision `ad6d30b089143769bdd8073f39eb6877b11dcb46`. The native-function index derives from the registration tables in that revision. Widget types and event fields were reviewed against the GTK script renderer. These are source-reviewed references, not live session verification. Native signatures and return/error contracts are still incomplete for functions not covered in the prose API chapters.

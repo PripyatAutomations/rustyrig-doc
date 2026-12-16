@@ -6,7 +6,7 @@
 
 RustyRig's built-in blocks are examples of a **provider-based extension model**. An oscillator, audio mixer, Boolean control, modem, rig backend, remote graph block or future DSP/SDR plugin should expose properties through the same typed interface. The consumer discovers a provider for the **instance**, enumerates descriptors, reads observations and submits changes. GTK, RustyScript and other frontends should not each invent independent settings schemas.
 
-A block *type* has a stable category and factory/plugin identifier (for example `rr-core:audio/mixer.mono`); a created *instance* has its own stable graph ID. Human-facing labels are not identifiers. The built-in type catalogue in `librustyrig/block.registry.h` describes kinds, not a fixed list of live instances or a guarantee that the implementation/provider is installed. Future third-party add-ons can expose their own types and descriptor implementations; this document describes the **contract**, not a completed dynamic plugin discovery or registration ABI.
+A block *type* has a stable category and factory/plugin identifier (for example `rr-core:audio/mixer.mono`); a created *instance* has its own stable graph ID. Human-facing labels are not identifiers. The built-in type catalogue in `librustyrig/block.registry.h` describes kinds, not a fixed list of live instances or a guarantee that the implementation/provider is installed. A dynamic property-provider resolver registry now exists: components register themselves at initialization and unregister before unloading. A future third-party add-on can supply a resolver without editing RustyScript or GTK. This is **provider registration**, not a claim that the complete loadable add-on or GNU Radio ABI is finished.
 
 See [block families and pin metadata](../routing/blocks.md) and [names and signals](../routing/names-and-signals.md).
 
@@ -65,11 +65,11 @@ This is **one** provider configuration request, not four independent calls. The 
 
 `set()` submits one field; `configure()` submits a dictionary. Both may return an accepted/pending result before the asynchronous backend completes. Scripts needing authoritative feedback must observe the resulting property/state and/or the normal server reply, rather than assuming a true return proves successful hardware reconfiguration.
 
-For the local modem provider, decoder type, mode, parameter, running, TX-enabled and audio source are exposed through the same generic interface. The existing `modem.configure()` operation and the specialized modem dialog share that backend. Changing decoder type revokes inherited TX enablement; an alternate configuration API must not restore it implicitly.
+For the local modem provider, decoder type, mode, parameter, running, TX-enabled and audio source are exposed through the same generic interface. The existing `modem.configure()` operation shares that backend; the Modem Properties dialog now uses the common descriptor-driven GTK editor. Changing decoder type revokes inherited TX enablement; an alternate configuration API must not restore it implicitly.
 
 ## Client-owned versus server-owned state
 
-**Client/local providers** operate on their owning local runtime. They include DSP utilities, oscillators, supported Boolean controls and local modems. GTK can use a specialized layout when the presentation warrants it, but its values and validation should still come from the same provider.
+**Client/local providers** operate on their owning local runtime. They include DSP utilities, oscillators, supported Boolean controls and local modems. GTK uses the common descriptor-driven editor for registered providers; separate creation wizards and purely visual block-label metadata are not runtime property catalogs.
 
 **Live server rig/VFO properties** belong to `rrserver`, are observed separately from commanded values and are operated through its existing authenticated object-property/rig-control path. Their property iteration convention is adapted to the shared provider convention: the shared iterator returns **true to continue**, while the pre-existing rig iterator returns true to stop. The rig backend retains strict integer step validation and native Hamlib/Yaesu/flrig/virtual rig control handlers.
 
@@ -119,6 +119,38 @@ Useful shared entry points:
 
 Results include `RR_CONTROL_OK`, `INVALID`, `NOT_FOUND`, `READ_ONLY`, `TYPE_MISMATCH`, `UNSUPPORTED`, `BACKEND_FAILED` and `PENDING`. A pending provider must copy queued data and call its completion callback at most once. Consumers must never mistake a pending command for a new observation.
 
+### Dynamic provider registration and instance resolution
+
+The runtime registry is declared alongside the provider in `<librustyrig/block.registry.h>`. Registration returns a token owned by the registering component, not by RustyScript or a GUI. There is no static slot count and no switch on a built-in block family in the generic consumers.
+
+```c
+/* Example resolver within a plugin or built-in module. */
+static bool resolve_property_instance(const char *id, void *context,
+                                      rr_block_property_binding_t *out) {
+    struct my_addon *addon = context;
+    if (!my_addon_has_instance(addon, id))
+        return false;
+    *out = (rr_block_property_binding_t){
+        .provider = &my_addon_property_provider,
+        .owner = addon
+    };
+    return true;
+}
+
+/* Module init: */
+registration = rr_block_property_register(resolve_property_instance, addon);
+
+/* Module stop: prevent new calls before freeing addon state/code. */
+rr_block_property_unregister(registration);
+registration = NULL;
+```
+
+The generic consumer requests `rr_block_property_resolve(instance_id, &binding)` and then uses the returned `provider` and `owner`. Optional `can_write` and `changed` hooks carry frontend-specific staging/permission policy without creating a new property catalog. A missing provider returns false; it must not cause the consumer to guess a property list from the block's display name. Providers remain responsible for owner lifetimes, thread affinity and authorization.
+
+Built-in utilities, oscillators and local modems now self-register in their own initialization paths; GTK registers local controls and staged server-graph providers in its module lifecycle. This removes the earlier hardcoded utility/oscillator/modem selection from `routing.block.*` and the separate GTK frontend property dispatch table. The shared GTK editor also handles scalar Booleans, strings/enums, colors, floating point and exact-width signed/unsigned integers without a fixed number of properties. Descriptor-driven forms are used for modem, Boolean switch, tone creation/editing and Routing/SrvRouting block properties.
+
+For RustyScript dictionaries, `rrs_dict_length` and `rrs_dict_entry` now enumerate the **submitted keys**, not a hardcoded descriptor subset: unknown or misspelled property names fail rather than silently disappearing. The common dispatcher validates the typed dictionary before the provider can mutate state. Provider-specific validation still applies to dependent properties, backend capabilities and safe graph transactions.
+
 ### Extension-author checklist
 
 1. Give the **type** a globally unambiguous plugin/factory ID and each **instance** a stable graph ID. Do not use localized labels as keys.
@@ -134,12 +166,14 @@ This checklist is a **design standard for new built-ins and add-ons**, not a cla
 
 ## Current limitations and verification
 
-The shared metadata/provider model is present and several built-in families have adapters. Provider discovery remains family-by-family in portions of the current client, and not all control, rig-backend UI or third-party add-on families have completed migration. Generic GTK rendering is being brought into alignment but specialized dialogs remain. Cross-machine live success, hardware readback and the newly added integration tests have **not been confirmed by this documentation review**. The manual should distinguish source-implemented, build-verified and live-tested features as the project matures.
+The shared metadata/provider model is present and several built-in families have adapters. The central family-switching property lookup has been replaced by registered instance resolvers; implementations still own their individual descriptor schemas and actual control behavior. Not all runtime block families or third-party add-ons have registered providers, and full dynamic add-on loading, sound/DSP graph plugin persistence and remote plugin registration remain separate architectural work. Cross-machine live success, hardware readback and the newly added integration tests have **not been confirmed by this documentation review**. The manual should distinguish source-implemented, build-verified and live-tested features as the project matures.
 
 ## Implementation sources
 
 - [Shared descriptors and C provider contract](https://github.com/PripyatAutomations/librustyrig/blob/main/include/librustyrig/block.registry.h)
-- [Shared property validation, dispatch and graph-document providers](https://github.com/PripyatAutomations/librustyrig/blob/main/src/block.properties.c)
+- [Shared property validation, dynamic resolver registry and graph-document providers](https://github.com/PripyatAutomations/librustyrig/blob/main/src/block.properties.c)
+- [RustyScript runtime dictionary iteration](https://github.com/PripyatAutomations/librustyaxe/blob/main/rustyscript/runtime.h)
+- [GTK module provider registration](https://github.com/PripyatAutomations/rustyrig-client/blob/main/rrclient/gtk/module.c)
 - [RustyScript block-property natives](https://github.com/PripyatAutomations/rustyrig-client/blob/main/rrclient/script.c)
 - [SrvRouting GTK editor and staged document](https://github.com/PripyatAutomations/rustyrig-client/blob/main/rrclient/gtk/gtk.server-routing.c)
 - [Server versioned graph administration](https://github.com/PripyatAutomations/rustyrig-rrserver/blob/main/rrserver/events.admin.c)
