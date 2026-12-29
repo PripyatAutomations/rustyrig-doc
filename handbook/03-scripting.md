@@ -42,5 +42,6 @@ This illustrates source-reviewed API signatures; it has not been executed agains
 - [Widget factories, packing and lifecycle](../reference/scripting/ui.md)
 - [Generic block properties and extension providers](../reference/scripting/block-properties.md)
 - [Native UI function inventory](../reference/scripting/native-ui.md)
+- [Complete current client/server native function index](../reference/scripting/native-functions.md)
 
-Bundled scripts are available in [rrscripts](https://github.com/PripyatAutomations/rustyrig-fw/tree/e951c7bc91324640ae162812262fcfe08efd9ebc/rrscripts). Consult [verification notes](../verification.md) before treating experimental scripts as production-ready.
+Bundled client scripts are available in [rustyrig-client/rrscripts](https://github.com/PripyatAutomations/rustyrig-client/tree/main/rrscripts). Consult [verification notes](../verification.md) before treating experimental scripts as production-ready.
