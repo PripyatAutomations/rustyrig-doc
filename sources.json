@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "review_date": "2026-12-16",
+  "review_date": "2026-12-28",
   "publication_order": [
     "handbook/01-getting-started.md",
     "handbook/02-operating.md",
@@ -335,33 +335,43 @@
     },
     {
       "path": "reference/scripting/native-functions.md",
-      "status": "current-source-derived-index",
+      "status": "current-source-derived-index-not-runtime-certified",
       "license": "MIT",
       "sources": [
         {
-          "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
+          "repository": "PripyatAutomations/librustyrig",
+          "revision": "ec21f80c99f65d173732cfafd84df561425125c6",
+          "path": "src/script.host.c"
+        },
+        {
+          "repository": "PripyatAutomations/librustyrig",
+          "revision": "ec21f80c99f65d173732cfafd84df561425125c6",
+          "path": "src/script.audio.c"
+        },
+        {
+          "repository": "PripyatAutomations/librustyrig",
+          "revision": "ec21f80c99f65d173732cfafd84df561425125c6",
+          "path": "src/script.sequence.c"
+        },
+        {
+          "repository": "PripyatAutomations/rustyrig-client",
+          "revision": "b80414262454ece37bf63b96931ec5fed42bd1a2",
           "path": "rrclient/script.c"
         },
         {
-          "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
-          "path": "rrscript/host.c"
+          "repository": "PripyatAutomations/rustyrig-rrserver",
+          "revision": "1606348865c6a1a4b4ff0cf65a951fff6fe6f4e1",
+          "path": "rrserver/script.c"
         },
         {
-          "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
-          "path": "rrscript/sequence.bindings.c"
+          "repository": "PripyatAutomations/rustyrig-rrserver",
+          "revision": "1606348865c6a1a4b4ff0cf65a951fff6fe6f4e1",
+          "path": "rrserver/script.graph.c"
         },
         {
-          "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
-          "path": "rrserver/script.graph.inc"
-        },
-        {
-          "repository": "PripyatAutomations/rustyrig-fw",
-          "revision": "ad6d30b089143769bdd8073f39eb6877b11dcb46",
-          "path": "rrserver/script.gpio.inc"
+          "repository": "PripyatAutomations/rustyrig-rrserver",
+          "revision": "1606348865c6a1a4b4ff0cf65a951fff6fe6f4e1",
+          "path": "rrserver/script.gpio.c"
         }
       ]
     },
