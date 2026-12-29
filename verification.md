@@ -14,6 +14,19 @@ Reviewed on December 8, 2026. "Current" means the documented statement was check
 
 Do not treat a parser test, mocked event test, accepted configuration save or directory listing as evidence of actual radio/PCM functionality. Experimental UI APIs are included only with explicit support limits.
 
+## December 28 split-repository RustyScript audit
+
+The maintained [native function index](reference/scripting/native-functions.md) was rebuilt from the current `main` source registrations of `librustyrig` (host, audio and sequence), `rustyrig-client`, and `rustyrig-rrserver` (main, graph and GPIO): **274 registration names**. The index links to the registration sites; [sources.json](sources.json) pins all seven files to their reviewed revisions. This supersedes the December 8 native index derived from the retired combined `rustyrig-fw` tree.
+
+**Verification performed:** static inspection and registration enumeration only; all 274 names were distinct within the seven source files. No build, packaged-script validation run, script execution, frontend session, hardware operation or server authorization test was performed. Registration does not imply runtime availability in a particular build.
+
+**Outstanding before handbook release:**
+- Re-review the signature, argument bounds, return value and error behavior of every native against its current handler; many old prose contracts still cite pre-split revisions.
+- Verify packaged `.rrs` scripts with the current parser and client/server host; separate executable scripts from declarative RustyUI layouts and wizard pages.
+- Check script lifecycle (load/reload/unload), event subscription cleanup, and provider/module hot-replacement with actual running hosts.
+- Test headless/TUI versus GTK feature gating and server-side permission boundaries; success on an asynchronous request is not proof that the requested change took effect.
+- Review and exercise dynamic plugin natives and widget methods separately; they are not counted in the 274 static native registrations.
+
 ## December 16 provider-registry migration (not yet built here)
 
 Source changes add a shared dynamic provider registry in `librustyrig`, self-registration for client built-ins, GTK module registration/unregistration, a generic Properties editor and arbitrary-key RustyScript dictionary enumeration in `librustyaxe`. Unit tests were added for resolver registration/unregistration and dictionary iteration. **These tests were committed but not executed as part of this documentation update.** In particular, no live end-to-end plugin loading/unloading or multi-repository compilation has been certified here. The [provider reference](reference/scripting/block-properties.md) separates implemented interfaces from future add-on requirements.
